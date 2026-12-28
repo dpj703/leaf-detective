@@ -1,0 +1,469 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>Leaf Detective | Plant Health Companion</title>
+
+    <link rel="stylesheet" href="style.css" />
+  </head>
+
+  <body>
+    <!-- Navigation bar -->
+    <header>
+      <nav class="navbar">
+        <a href="#" class="logo">🌱 Leaf Detective</a>
+
+        <ul class="nav-links">
+          <li><a href="#home">Home</a></li>
+          <li><a href="#plants">My Plants</a></li>
+          <li><a href="#checker">Symptom Checker</a></li>
+          <li><a href="#journal">Care Journal</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <!-- Homepage -->
+    <main>
+      <section class="hero" id="home">
+        <div class="hero-content">
+          <p class="welcome">WELCOME TO LEAF DETECTIVE 🌿</p>
+
+          <h1>
+            Don't just grow plants.
+            <span>Understand them.</span>
+          </h1>
+
+          <p class="hero-description">
+            Your plants can't tell you what's wrong, but their leaves can give
+            you clues. Discover possible problems and learn how to help your
+            plants thrive.
+          </p>
+
+          <a href="#checker" class="primary-button"> Investigate a Plant → </a>
+        </div>
+
+        <div class="hero-image">
+          <div class="plant-emoji">🪴</div>
+        </div>
+      </section>
+
+      <!-- Features -->
+      <section class="features" id="plants">
+        <div class="section-heading">
+          <p>YOUR PLANT CARE COMPANION</p>
+          <h2>Become a plant detective</h2>
+        </div>
+
+        <div class="feature-container">
+          <article class="feature-card">
+            <div class="feature-icon">🔍</div>
+            <h3>Symptom Checker</h3>
+            <p>
+              Investigate unusual symptoms and discover possible reasons your
+              plant isn't thriving.
+            </p>
+            <a href="#checker">Check symptoms →</a>
+          </article>
+
+          <article class="feature-card">
+            <div class="feature-icon">🌿</div>
+            <h3>My Plants</h3>
+            <p>
+              Keep all your plants together and manage their individual care
+              information.
+            </p>
+            <a href="#plants">Explore plants →</a>
+          </article>
+
+          <article class="feature-card">
+            <div class="feature-icon">📖</div>
+            <h3>Care Journal</h3>
+            <p>
+              Record watering, observations and changes in your plant's health
+              over time.
+            </p>
+            <a href="#journal">View journal →</a>
+          </article>
+        </div>
+      </section>
+
+      <!-- MY PLANT COLLECTION -->
+
+      <section class="collection-section" id="my-collection">
+        <div class="section-heading">
+          <p>YOUR LITTLE GREEN FAMILY</p>
+
+          <h2>My Plant Collection 🪴</h2>
+
+          <p>Keep all your plants together and get to know each one.</p>
+        </div>
+
+        <!-- Add Plant Form -->
+
+        <div class="add-plant-container">
+          <h3>Add a new plant</h3>
+
+          <form id="plant-form">
+            <input
+              type="text"
+              id="plant-name"
+              placeholder="Give your plant a nickname"
+              required
+            />
+
+            <select id="plant-type" required>
+              <option value="">Choose your plant</option>
+
+              <option value="Monstera">Monstera</option>
+
+              <option value="Cactus">Cactus</option>
+
+              <option value="Snake Plant">Snake Plant</option>
+
+              <option value="Pothos">Pothos</option>
+
+              <option value="Peace Lily">Peace Lily</option>
+
+              <option value="Other">Other</option>
+            </select>
+
+            <button type="submit" class="primary-button">+ Add Plant</button>
+          </form>
+        </div>
+
+        <!-- Plant Cards -->
+
+        <div id="plant-list" class="plant-grid">
+          <!-- Plant cards will appear here -->
+        </div>
+      </section>
+
+      <!-- Symptom checker placeholder -->
+      <section class="checker-section" id="checker">
+        <div class="section-heading">
+          <p>LET'S SOLVE THE MYSTERY</p>
+          <h2>What's happening to your plant?</h2>
+          <p>Select all the symptoms you've noticed.</p>
+        </div>
+
+        <div class="symptom-container">
+          <label class="symptom-option">
+            <input type="checkbox" value="yellow" />
+            <span>Yellowing leaves</span>
+          </label>
+
+          <label class="symptom-option">
+            <input type="checkbox" value="brownEdges" />
+            <span>Brown or crispy edges</span>
+          </label>
+
+          <label class="symptom-option">
+            <input type="checkbox" value="drooping" />
+            <span>Drooping or wilting</span>
+          </label>
+
+          <label class="symptom-option">
+            <input type="checkbox" value="brownSpots" />
+            <span>Brown spots on leaves</span>
+          </label>
+
+          <label class="symptom-option">
+            <input type="checkbox" value="falling" />
+            <span>Falling leaves</span>
+          </label>
+
+          <label class="symptom-option">
+            <input type="checkbox" value="slowGrowth" />
+            <span>Slow or no growth</span>
+          </label>
+
+          <label class="symptom-option">
+            <input type="checkbox" value="mushyStems" />
+            <span>Mushy or soft stems</span>
+          </label>
+
+          <label class="symptom-option">
+            <input type="checkbox" value="wetSoil" />
+            <span>Soil stays wet for a long time</span>
+          </label>
+        </div>
+
+        <p id="selected-count">0 symptoms selected</p>
+
+        <button class="primary-button" id="analyze-button">
+          Analyze Symptoms →
+        </button>
+
+        <div id="results" class="results-container"></div>
+        <div id="personalized-results" class="results-container"></div>
+      </section>
+
+      <!-- PLANT HABIT QUESTIONNAIRE -->
+
+      <section class="habits-section" id="habits">
+        <div class="section-heading">
+          <p>GET TO KNOW YOUR PLANT</p>
+
+          <h2>Let's learn about your plant!</h2>
+
+          <p>
+            Your everyday care habits can give us important clues about your
+            plant's health.
+          </p>
+        </div>
+
+        <form id="habit-form">
+          <div class="question-card">
+            <h3>1. How often do you water your plant?</h3>
+
+            <label>
+              <input type="radio" name="watering" value="daily" required />
+              Every day
+            </label>
+
+            <label>
+              <input type="radio" name="watering" value="frequent" />
+              Every 2–3 days
+            </label>
+
+            <label>
+              <input type="radio" name="watering" value="weekly" />
+              Once a week
+            </label>
+
+            <label>
+              <input type="radio" name="watering" value="dry" />
+              Only when the soil feels dry
+            </label>
+
+            <label>
+              <input type="radio" name="watering" value="irregular" />
+              Irregularly
+            </label>
+          </div>
+
+          <div class="question-card">
+            <h3>2. How much sunlight does it receive?</h3>
+
+            <label>
+              <input type="radio" name="sunlight" value="direct" required />
+              Direct sunlight
+            </label>
+
+            <label>
+              <input type="radio" name="sunlight" value="indirect" />
+              Indirect sunlight
+            </label>
+
+            <label>
+              <input type="radio" name="sunlight" value="low" />
+              Low light
+            </label>
+
+            <label>
+              <input type="radio" name="sunlight" value="none" />
+              Almost no sunlight
+            </label>
+          </div>
+
+          <div class="question-card">
+            <h3>3. What is the soil usually like?</h3>
+
+            <label>
+              <input type="radio" name="soil" value="dry" required />
+              Usually dry
+            </label>
+
+            <label>
+              <input type="radio" name="soil" value="moist" />
+              Usually moist
+            </label>
+
+            <label>
+              <input type="radio" name="soil" value="soggy" />
+              Often soggy
+            </label>
+
+            <label>
+              <input type="radio" name="soil" value="unknown" />
+              I don't check
+            </label>
+          </div>
+
+          <div class="question-card">
+            <h3>4. Where is your plant located?</h3>
+
+            <label>
+              <input type="radio" name="location" value="window" required />
+              Near a window
+            </label>
+
+            <label>
+              <input type="radio" name="location" value="away" />
+              Away from windows
+            </label>
+
+            <label>
+              <input type="radio" name="location" value="outside" />
+              Outside
+            </label>
+
+            <label>
+              <input type="radio" name="location" value="moving" />
+              I move it around
+            </label>
+          </div>
+
+          <div class="question-card">
+            <h3>5. How often do you use fertilizer?</h3>
+
+            <label>
+              <input type="radio" name="fertilizer" value="weekly" required />
+              Weekly
+            </label>
+
+            <label>
+              <input type="radio" name="fertilizer" value="monthly" />
+              Once every few months
+            </label>
+
+            <label>
+              <input type="radio" name="fertilizer" value="rarely" />
+              Rarely
+            </label>
+
+            <label>
+              <input type="radio" name="fertilizer" value="never" />
+              Never
+            </label>
+          </div>
+
+          <button type="submit" class="primary-button">
+            Save My Plant Habits →
+          </button>
+        </form>
+
+        <div id="habit-results"></div>
+      </section>
+
+      <!-- CARE JOURNAL -->
+
+      <section class="journal-section" id="journal">
+        <div class="section-heading">
+          <p>YOUR PLANT'S STORY</p>
+
+          <h2>Care Journal 📖</h2>
+
+          <p>
+            Record your plant's care activities and watch its journey over time.
+          </p>
+        </div>
+
+        <div class="journal-container">
+          <h3>Add a journal entry</h3>
+
+          <form id="journal-form">
+            <label for="journal-plant"> Which plant is this about? </label>
+
+            <select id="journal-plant" required>
+              <option value="">Choose a plant</option>
+            </select>
+
+            <label for="journal-type"> What did you do? </label>
+
+            <select id="journal-type" required>
+              <option value="">Choose an activity</option>
+
+              <option value="💧 Watering">Watering</option>
+
+              <option value="🔍 Observation">Observation</option>
+
+              <option value="🌱 Fertilizing">Fertilizing</option>
+
+              <option value="🪴 Repotting">Repotting</option>
+
+              <option value="🌿 Other">Other</option>
+            </select>
+
+            <label for="journal-note"> Tell us about it </label>
+
+            <textarea
+              id="journal-note"
+              placeholder="What happened with your plant today?"
+              required
+            ></textarea>
+
+            <button type="submit" class="primary-button">
+              Save Journal Entry →
+            </button>
+          </form>
+        </div>
+
+        <div class="journal-history">
+          <h3>Recent Entries</h3>
+
+          <div id="journal-entries">
+            <p>Your journal entries will appear here.</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- PLANT RECOVERY JOURNEY -->
+
+      <section class="recovery-section" id="recovery">
+        <div class="section-heading">
+          <p>EVERY LEAF HAS A STORY</p>
+
+          <h2>Plant Recovery Journey 🌱</h2>
+
+          <p>
+            Track your plant's progress and celebrate every little improvement.
+          </p>
+        </div>
+
+        <div class="recovery-container">
+          <h3>Start a recovery journey</h3>
+
+          <form id="recovery-form">
+            <label for="recovery-plant"> Choose your plant </label>
+
+            <select id="recovery-plant" required>
+              <option value="">Choose a plant</option>
+            </select>
+
+            <label for="recovery-issue"> What problem are you tracking? </label>
+
+            <input
+              type="text"
+              id="recovery-issue"
+              placeholder="e.g. Yellowing leaves"
+              required
+            />
+
+            <button type="submit" class="primary-button">
+              Start Recovery Journey →
+            </button>
+          </form>
+        </div>
+
+        <div class="recovery-container">
+          <h3>My Recovery Journeys</h3>
+
+          <div id="recovery-list">
+            <p>Your recovery journeys will appear here.</p>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+      <p>🌱 Leaf Detective © 2026</p>
+      <p>Helping your plants grow, one clue at a time.</p>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
