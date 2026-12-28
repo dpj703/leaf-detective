@@ -1,0 +1,756 @@
+
+/* GENERAL PAGE STYLING */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background-color: #faf9f4;
+  color: #263d2c;
+  line-height: 1.6;
+}
+
+/* NAVIGATION BAR */
+
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 22px 8%;
+  background-color: #ffffff;
+}
+
+.logo {
+  font-size: 23px;
+  font-weight: bold;
+  color: #315c3d;
+  text-decoration: none;
+}
+
+.nav-links {
+  display: flex;
+  list-style: none;
+  gap: 30px;
+}
+
+.nav-links a {
+  text-decoration: none;
+  color: #405344;
+  font-size: 14px;
+  transition: color 0.3s;
+}
+
+.nav-links a:hover {
+  color: #79a77e;
+}
+
+/* HERO SECTION */
+
+.hero {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 100px 10%;
+  min-height: 470px;
+  background-color: #edf3e9;
+}
+
+.hero-content {
+  max-width: 580px;
+}
+
+.welcome {
+  color: #668b69;
+  font-size: 13px;
+  font-weight: bold;
+  letter-spacing: 2px;
+  margin-bottom: 18px;
+}
+
+.hero h1 {
+  font-size: 48px;
+  line-height: 1.2;
+  margin-bottom: 20px;
+}
+
+.hero h1 span {
+  display: block;
+  color: #719b72;
+}
+
+.hero-description {
+  color: #657367;
+  font-size: 16px;
+  margin-bottom: 30px;
+  max-width: 480px;
+}
+
+.primary-button {
+  display: inline-block;
+  background-color: #527b58;
+  color: white;
+  padding: 14px 25px;
+  border-radius: 8px;
+  text-decoration: none;
+  font-weight: bold;
+  transition: background-color 0.3s;
+}
+
+.primary-button:hover {
+  background-color: #365e3e;
+}
+
+.hero-image {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.plant-emoji {
+  font-size: 145px;
+  background-color: #dce9d8;
+  width: 260px;
+  height: 260px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border-radius: 50%;
+}
+
+/* SECTION HEADINGS */
+
+.features {
+  padding: 85px 8%;
+}
+
+.section-heading {
+  text-align: center;
+  margin-bottom: 40px;
+}
+
+.section-heading > p:first-child {
+  color: #719b72;
+  font-size: 12px;
+  font-weight: bold;
+  letter-spacing: 2px;
+}
+
+.section-heading h2 {
+  font-size: 32px;
+  margin: 10px 0;
+}
+
+/* FEATURE CARDS */
+
+.feature-container {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 25px;
+}
+
+.feature-card {
+  background-color: white;
+  padding: 30px;
+  border-radius: 14px;
+  box-shadow: 0 4px 18px rgba(0, 0, 0, 0.05);
+  transition: transform 0.3s;
+}
+
+.feature-card:hover {
+  transform: translateY(-5px);
+}
+
+.feature-icon {
+  font-size: 35px;
+  margin-bottom: 15px;
+}
+
+.feature-card h3 {
+  margin-bottom: 12px;
+  font-size: 20px;
+}
+
+.feature-card p {
+  color: #718073;
+  font-size: 14px;
+  margin-bottom: 20px;
+}
+
+.feature-card a {
+  color: #527b58;
+  text-decoration: none;
+  font-weight: bold;
+  font-size: 14px;
+}
+
+/* SYMPTOM CHECKER */
+
+.checker-section {
+  background-color: #edf3e9;
+  padding: 80px 20px;
+  text-align: center;
+}
+
+.checker-section .section-heading {
+  margin-bottom: 25px;
+}
+
+.checker-section .section-heading > p:last-child {
+  color: #657367;
+  letter-spacing: normal;
+  font-weight: normal;
+  font-size: 15px;
+}
+
+/* JOURNAL SECTION */
+
+.journal-section {
+  padding: 75px 20px;
+  text-align: center;
+}
+
+.journal-section h2 {
+  font-size: 30px;
+  margin-bottom: 12px;
+}
+
+.journal-section p {
+  color: #718073;
+}
+
+/* FOOTER */
+
+footer {
+  background-color: #294b34;
+  color: white;
+  text-align: center;
+  padding: 25px;
+  font-size: 13px;
+}
+
+/* MOBILE RESPONSIVENESS */
+
+@media (max-width: 768px) {
+
+  .navbar {
+      flex-direction: column;
+      gap: 15px;
+  }
+
+  .nav-links {
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 15px;
+  }
+
+  .hero {
+      flex-direction: column;
+      text-align: center;
+      padding: 65px 7%;
+      gap: 35px;
+  }
+
+  .hero h1 {
+      font-size: 36px;
+  }
+
+  .hero-description {
+      margin-left: auto;
+      margin-right: auto;
+  }
+
+  .plant-emoji {
+      width: 190px;
+      height: 190px;
+      font-size: 100px;
+  }
+
+  .feature-container {
+      grid-template-columns: 1fr;
+  }
+
+  .section-heading h2 {
+      font-size: 26px;
+  }
+}
+
+
+/* SYMPTOM CHECKER OPTIONS */
+
+.symptom-container {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 15px;
+  max-width: 750px;
+  margin: 35px auto 20px;
+  text-align: left;
+}
+
+.symptom-option {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 18px;
+  background-color: white;
+  border: 2px solid #e4eadf;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.symptom-option:hover {
+  border-color: #719b72;
+  background-color: #f3f7f0;
+}
+
+.symptom-option input {
+  width: 18px;
+  height: 18px;
+  accent-color: #527b58;
+  cursor: pointer;
+}
+
+.symptom-option:has(input:checked) {
+  border-color: #527b58;
+  background-color: #edf3e9;
+}
+
+#selected-count {
+  color: #718073;
+  margin: 20px 0;
+}
+
+#analyze-button {
+  border: none;
+  cursor: pointer;
+  font-size: 15px;
+}
+
+.results-container {
+  max-width: 750px;
+  margin: 35px auto;
+  text-align: left;
+}
+
+.result-card {
+  background-color: white;
+  border: 1px solid #dce8d9;
+  border-radius: 12px;
+  padding: 25px;
+  margin-bottom: 18px;
+}
+
+.result-card h3 {
+  color: #365e3e;
+  margin-bottom: 12px;
+}
+
+.result-card p {
+  color: #657367;
+  margin-bottom: 12px;
+}
+
+.result-card ul {
+  padding-left: 22px;
+  color: #657367;
+}
+
+.no-results {
+  background: white;
+  padding: 20px;
+  border-radius: 10px;
+  color: #657367;
+}
+
+@media (max-width: 600px) {
+  .symptom-container {
+      grid-template-columns: 1fr;
+  }
+}
+
+
+/* PLANT HABIT QUESTIONNAIRE */
+
+.habits-section {
+  padding: 80px 8%;
+  background-color: #faf9f4;
+}
+
+#habit-form {
+  max-width: 750px;
+  margin: 0 auto;
+}
+
+.question-card {
+  background-color: white;
+  padding: 25px;
+  margin-bottom: 20px;
+  border-radius: 12px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.04);
+}
+
+.question-card h3 {
+  margin-bottom: 18px;
+  color: #365e3e;
+}
+
+.question-card label {
+  display: block;
+  padding: 12px;
+  margin-bottom: 8px;
+  background-color: #f5f7f2;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.question-card label:hover {
+  background-color: #edf3e9;
+}
+
+.question-card input {
+  accent-color: #527b58;
+  margin-right: 10px;
+}
+
+#habit-results {
+  max-width: 750px;
+  margin: 25px auto;
+}
+
+/* ==================================
+   MY PLANT COLLECTION
+================================== */
+
+.collection-section {
+  padding: 80px 8%;
+  background-color: #f3f6ef;
+}
+
+.add-plant-container {
+  max-width: 550px;
+  margin: 30px auto;
+  padding: 30px;
+  background: white;
+  border-radius: 15px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+}
+
+.add-plant-container h3 {
+  color: #365e3e;
+  margin-bottom: 20px;
+}
+
+#plant-form {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+#plant-form input,
+#plant-form select {
+  padding: 13px;
+  border: 1px solid #dce4d7;
+  border-radius: 8px;
+  font-size: 15px;
+  background: white;
+}
+
+#plant-form input:focus,
+#plant-form select:focus {
+  outline: 2px solid #719875;
+}
+
+.plant-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 20px;
+  max-width: 1000px;
+  margin: 40px auto 0;
+}
+
+.plant-card {
+  background: white;
+  padding: 25px;
+  text-align: center;
+  border-radius: 15px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+}
+
+.plant-illustration {
+  font-size: 55px;
+  margin-bottom: 15px;
+}
+
+.plant-card h3 {
+  color: #365e3e;
+  margin-bottom: 8px;
+}
+
+.plant-card p {
+  color: #777;
+  margin-bottom: 15px;
+}
+
+.delete-plant {
+  background: #f8e9e7;
+  color: #a33c32;
+  border: none;
+  padding: 9px 15px;
+  border-radius: 7px;
+  cursor: pointer;
+}
+
+.delete-plant:hover {
+  background: #f1d6d3;
+}
+
+
+/* ==================================
+   CARE JOURNAL
+================================== */
+
+.journal-section {
+  padding: 80px 8%;
+  background-color: #faf9f4;
+}
+
+.journal-container {
+  max-width: 600px;
+  margin: 30px auto 50px;
+  padding: 30px;
+  background: white;
+  border-radius: 15px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+}
+
+.journal-container h3,
+.journal-history h3 {
+  color: #365e3e;
+  margin-bottom: 20px;
+}
+
+#journal-form {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+#journal-form label {
+  font-weight: 600;
+  color: #365e3e;
+}
+
+#journal-form input,
+#journal-form select,
+#journal-form textarea {
+  padding: 13px;
+  border: 1px solid #dce4d7;
+  border-radius: 8px;
+  font-size: 15px;
+  font-family: inherit;
+}
+
+#journal-form textarea {
+  min-height: 110px;
+  resize: vertical;
+}
+
+.journal-history {
+  max-width: 750px;
+  margin: auto;
+}
+
+.journal-entry {
+  background: white;
+  padding: 22px;
+  margin-bottom: 15px;
+  border-radius: 12px;
+  border-left: 5px solid #719875;
+  box-shadow: 0 3px 12px rgba(0,0,0,0.04);
+}
+
+.journal-entry h4 {
+  color: #365e3e;
+  margin-bottom: 8px;
+}
+
+.journal-entry p {
+  margin-bottom: 10px;
+  color: #666;
+}
+
+.delete-entry {
+  border: none;
+  background: #f8e9e7;
+  color: #a33c32;
+  padding: 8px 12px;
+  border-radius: 7px;
+  cursor: pointer;
+}
+
+
+/* ==================================
+   PLANT RECOVERY JOURNEY
+================================== */
+
+.recovery-section {
+  padding: 80px 8%;
+  background-color: #f3f6ef;
+}
+
+.recovery-container {
+  max-width: 650px;
+  margin: 30px auto;
+  padding: 30px;
+  background: white;
+  border-radius: 15px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+}
+
+.recovery-container h3 {
+  color: #365e3e;
+  margin-bottom: 20px;
+}
+
+#recovery-form {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+#recovery-form label {
+  font-weight: 600;
+  color: #365e3e;
+}
+
+#recovery-form input,
+#recovery-form select {
+  padding: 13px;
+  border: 1px solid #dce4d7;
+  border-radius: 8px;
+  font-size: 15px;
+}
+
+.recovery-card {
+  padding: 20px;
+  margin-bottom: 18px;
+  border-left: 5px solid #719875;
+  background: #f8faf6;
+  border-radius: 10px;
+}
+
+.recovery-card h4 {
+  color: #365e3e;
+  margin-bottom: 10px;
+}
+
+.recovery-card select,
+.recovery-card textarea {
+  width: 100%;
+  padding: 10px;
+  margin-top: 10px;
+  border: 1px solid #dce4d7;
+  border-radius: 7px;
+  font-family: inherit;
+}
+
+.recovery-card textarea {
+  min-height: 75px;
+  resize: vertical;
+}
+
+.recovery-card button {
+  margin-top: 12px;
+  margin-right: 6px;
+  padding: 9px 13px;
+  border: none;
+  border-radius: 7px;
+  cursor: pointer;
+}
+
+.save-progress {
+  background: #527b58;
+  color: white;
+}
+
+.finish-recovery {
+  background: #e6eee2;
+  color: #365e3e;
+}
+
+.delete-recovery {
+  background-color: #dc6b6b;
+  color: white;
+  border: none;
+  padding: 10px 16px;
+  border-radius: 6px;
+  cursor: pointer;
+  margin-top: 10px;
+}
+
+.delete-recovery:hover {
+  background-color: #bd4545;
+}
+
+
+/* ==================================
+   RECOVERY JOURNEY TIMELINE
+================================== */
+
+.recovery-timeline {
+  position: relative;
+  margin: 20px 0;
+  padding-left: 25px;
+}
+
+.timeline-item {
+  position: relative;
+  padding: 0 0 25px 20px;
+  border-left: 2px solid #a8c9a0;
+}
+
+.timeline-item:last-child {
+  border-left: 2px solid transparent;
+}
+
+.timeline-dot {
+  position: absolute;
+  left: -9px;
+  top: 0;
+  width: 14px;
+  height: 14px;
+  background-color: #6b9b65;
+  border: 3px solid white;
+  border-radius: 50%;
+}
+
+.timeline-content {
+  background-color: #f1f7ee;
+  padding: 15px;
+  border-radius: 10px;
+}
+
+.timeline-date {
+  color: #66845e;
+  font-size: 13px;
+  font-weight: bold;
+  margin-bottom: 5px;
+}
+
+.timeline-content h4 {
+  color: #426b3e;
+  margin: 5px 0;
+}
+
+.timeline-content p {
+  margin-bottom: 5px;
+  line-height: 1.5;
+}
