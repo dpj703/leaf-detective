@@ -8,8 +8,8 @@
 // RESET PLANT HABIT QUESTIONNAIRE
 // ==================================
 
-localStorage.removeItem('plantHabits');
-localStorage.removeItem('habitsCompleted');
+sessionStorage.removeItem('plantHabits');
+sessionStorage.removeItem('habitsCompleted');
 
 // STEP 1: Find HTML elements
 
@@ -237,11 +237,9 @@ function analyzeSymptoms() {
 
   function analyzePlantHabits(selectedSymptoms) {
 
-      const savedData = localStorage.getItem('plantHabits');
-
-      const habitsCompleted = localStorage.getItem(
-          'habitsCompleted'
-      );
+      const savedData = sessionStorage.getItem('plantHabits');
+    
+      const habitsCompleted = sessionStorage.getItem('habitsCompleted');
 
       if (!savedData || habitsCompleted !== 'true') {
 
@@ -437,12 +435,12 @@ habitForm.addEventListener('submit', function(event) {
     };
 
 
-    localStorage.setItem(
-        'plantHabits',
-        JSON.stringify(habits)
+    sessionStorage.setItem(
+      'plantHabits',
+      JSON.stringify(habits)
     );
-
-    localStorage.setItem('habitsCompleted', 'true');
+  
+    sessionStorage.setItem('habitsCompleted', 'true');
 
 
     habitResults.innerHTML = `
