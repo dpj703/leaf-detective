@@ -4,6 +4,13 @@
 // SYMPTOM CHECKER
 // ==================================
 
+// ==================================
+// RESET PLANT HABIT QUESTIONNAIRE
+// ==================================
+
+localStorage.removeItem('plantHabits');
+localStorage.removeItem('habitsCompleted');
+
 // STEP 1: Find HTML elements
 
 const symptomCheckboxes = document.querySelectorAll(
